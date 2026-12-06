@@ -80,13 +80,13 @@ petAvatars.forEach((avatar) => {
 
 const reports = {
   tochi: {
-    meta: 'ACM TOCHI / FIRST AUTHOR / SUBMITTED AUGUST 2026',
+    meta: 'IJHCI / FIRST AUTHOR / UNDER REVIEW',
     title: copy('Designing Corrective Feedback', '纠正性反馈界面设计'),
     deck: copy('How interface structure shapes user review, training data, and model outputs.', '界面结构如何塑造用户审查、训练数据与模型输出。'),
     facts: [
       ['ROLE', copy('First author / Research / Interface design / Evaluation', '第一作者 / 研究 / 界面设计 / 评估')],
       ['METHODS', copy('Behavior / Eye tracking / Record audit / Single-blind choice', '行为 / 眼动 / 记录审计 / 单盲选择')],
-      ['STATUS', copy('Submitted to ACM TOCHI / manuscript available upon request', '已投稿 ACM TOCHI / 稿件可按需提供')]
+      ['STATUS', copy('Under review at IJHCI / manuscript available upon request', 'IJHCI 审稿中 / 稿件可按需提供')]
     ],
     blocks: [
       { type: 'section', index: 'RESEARCH QUESTION', title: copy('Human feedback is not a ready-made signal. The interface helps produce it.', '人类反馈不是现成的信号，界面参与了它的产生。'), text: copy('Before feedback can become training data, a person must inspect an output, relate it to a goal, locate what failed, and decide how to repair it. This work asks what interface functions support that review and what remains in the resulting records.', '反馈成为训练数据之前，用户需要检查输出、关联任务目标、定位失败并决定如何修正。本研究关注界面功能如何支持这一过程，以及最终记录中保留了什么。') },
